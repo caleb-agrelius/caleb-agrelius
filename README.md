@@ -37,7 +37,6 @@
 
 - [agrelius_financial_frontend](https://github.com/caleb-agrelius/agrelius_financial_frontend) — TypeScript frontend for a financial dashboard / analytics prototype.
 - [agentic-development-microservice](https://github.com/caleb-agrelius/agentic-development-microservice) — Python microservice exploring agentic/automation workflows and integrations.
-- [discord_clone](https://github.com/caleb-agrelius/discord_clone) — Full-stack TypeScript/React/Realtime sandbox implementing chat UI and features.
 
 (Other public sandboxes and experiments: [vite-react-sandbox](https://github.com/caleb-agrelius/vite-react-sandbox), [nostromo](https://github.com/caleb-agrelius/nostromo).)
 
