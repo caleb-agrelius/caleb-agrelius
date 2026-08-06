@@ -33,7 +33,6 @@
 ---
 
 ## ✨ Featured Projects
-(Selected from your public repos — edit descriptions as you like.)
 
 - [agrelius_financial_frontend](https://github.com/caleb-agrelius/agrelius_financial_frontend) — TypeScript frontend for a financial dashboard / analytics prototype.
 - [agentic-development-microservice](https://github.com/caleb-agrelius/agentic-development-microservice) — Python microservice exploring agentic/automation workflows and integrations.
