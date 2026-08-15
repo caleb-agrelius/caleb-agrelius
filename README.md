@@ -25,10 +25,8 @@
 ---
 
 ## 🛠️ Tech Snapshot
-- Languages: TypeScript, Python, GDScript (and C++ experiments)
-- Frontend: React, Vite
-- Backend: Python microservices
-- Tools: Docker, unit testing, quick prototypes
+- Languages: TypeScript, Python, GDScript, C++, Java
+- Tools: Docker, AWS, Gitlab, Terraform, Cloudflare, Github Copilot
 
 ---
 
@@ -38,18 +36,6 @@
 - [agentic-development-microservice](https://github.com/caleb-agrelius/agentic-development-microservice) — Python microservice exploring agentic/automation workflows and integrations.
 
 (Other public sandboxes and experiments: [vite-react-sandbox](https://github.com/caleb-agrelius/vite-react-sandbox), [nostromo](https://github.com/caleb-agrelius/nostromo).)
-
----
-
-## 📊 GitHub Stats
-<div align="center">
-  <a href="https://github.com/caleb-agrelius">
-    <img height="150" src="https://github-readme-stats.vercel.app/api?username=caleb-agrelius&show_icons=true&theme=tokyonight&count_private=true" alt="Caleb's GitHub stats"/>
-  </a>
-  <a href="https://github.com/caleb-agrelius">
-    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caleb-agrelius&layout=compact&theme=tokyonight" alt="Top languages"/>
-  </a>
-</div>
 
 ---
 
